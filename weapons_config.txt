@@ -1,0 +1,16 @@
+# Weapon Configuration
+# Format: KEY WEAPON_NAME
+# Example: F1 R-301
+
+F1 R-301
+F2 R-99
+F3 Volt
+F4 Flatline
+F5 CAR
+F6 Hemlok
+F7 Nemesis
+F8 Alternator
+F9 Havoc
+F10 Devotion
+F11 Spitfire
+F12 L-STAR
